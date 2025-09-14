@@ -1,0 +1,2 @@
+# encapsulation
+Powerpuff Heirarchy
